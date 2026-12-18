@@ -3,7 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
+    <meta
+      name="description"
+      content="Vansh Kumar — Full Stack Web Developer specializing in the MERN stack, REST APIs, and responsive web applications."
+    />
+    <title>Vansh Kumar | Full Stack Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="index.css" />
     <link
       rel="stylesheet"
@@ -12,405 +22,509 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
   </head>
   <body>
-    <header class="" id="home">
-     <nav class="navbar flex between wrapper">
-          <a href="#" class="logo">Vansh.</a>
+    <header id="top">
+      <nav class="navbar wrapper" aria-label="Primary">
+        <a href="#home" class="logo">Vansh.</a>
 
-        <!-- DESKTOP Amenu -->
-        <ul class="navlist flex gap-3">
+        <ul class="navlist">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#services">Education</a></li>
-          <li><a href="#skills">Skill</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#project">Portfolio</a></li>
-          <li><a href="#contact">Contact us</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-         <div class="desktop-action flex gap-2">
-        <a href="login.html" class="btn12"
-            >Sign in&nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i
-          ></a>
-          <a href="#" class="hamburger">
-            <i class="fa-solid fa-bars"></i>
+
+        <div class="desktop-action">
+          <a href="login.html" class="btn12">
+            Sign in <i class="fa-solid fa-arrow-right-from-bracket"></i>
           </a>
-         </div>
-         <!-- Mobile menu -->
-        <ul class="mobile-menu">
-              <li><a href="#home">Home</a></li>
+          <button
+            type="button"
+            class="hamburger"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+
+        <ul class="mobile-menu" id="mobile-menu">
+          <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#services">Education</a></li>
-          <li><a href="#skills">Skill</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#project">Portfolio</a></li>
-          <li><a href="#contact">Contact us</a></li>
-            <a href="login.html" class="btn-sign"
-              >Sign in&nbsp;<i class="fa-solid fa-arrow-right-from-bracket"></i
-            ></a>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <a href="login.html" class="btn-sign">
+              Sign in <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
           </li>
         </ul>
-         
-     </nav>
+      </nav>
     </header>
+
     <main>
-    <section class="home" id="home">
-      <div class="home-content">
-        <h3>Hello,It's Me</h3>
-        <h1>VANSH KUMAR</h1>
-        <h3>And I'm a <span class="text"></span></h3>
-        <p>
-          I'm a web Developer and I am a fresher Lorem ipsum dolor sit amet
-          consectetur adipisicing elit. Laboriosam incidunt, dolores sed minima
-          placeat totam similique animi est neque distinctio.
-        </p>
-        <div class="icon">
-          <a href="https://youtube.com/@codingvansh?si=1wUIQHJnBT_YOBcw"
-            ><i class="fa-brands fa-youtube"></i
-          ></a>
-          <a href="https://www.hackerrank.com/profile/vansh200622"
-            ><i class="fa-brands fa-hackerrank"></i
-          ></a>
-          <a href="https://github.com/student-vansh"
-            ><i class="fa-brands fa-github"></i
-          ></a>
-          <a
-            href="https://www.linkedin.com/in/vansh-9196422b4?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-            style="border-radius: 4px"
-            ><i class="fa-brands fa-linkedin"></i
-          ></a>
+      <section class="home" id="home">
+        <div class="home-inner wrapper">
+          <div class="home-content">
+            <p class="eyebrow">Hello, it's me</p>
+            <h1>VANSH KUMAR</h1>
+            <h2>And I'm a <span class="text"></span></h2>
+            <p class="lead">
+              Full Stack Developer and B.Tech (Information Technology) student
+              building reliable, user-focused web applications with the MERN
+              stack, REST APIs, and clean, responsive interfaces.
+            </p>
+            <div class="icon" aria-label="Social profiles">
+              <a
+                href="https://youtube.com/@codingvansh?si=1wUIQHJnBT_YOBcw"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+              >
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+              <a
+                href="https://www.hackerrank.com/profile/vansh200622"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="HackerRank"
+              >
+                <i class="fa-brands fa-hackerrank"></i>
+              </a>
+              <a
+                href="https://github.com/student-vansh"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/vansh-9196422b4/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+            </div>
+            <div class="btn">
+              <a
+                class="btn-primary"
+                href="VanshResume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Download CV</a
+              >
+              <a class="btn-secondary" href="#contact">Hire me</a>
+            </div>
+          </div>
+          <div class="home-img">
+            <img src="imagevansh.png" alt="Portrait of Vansh Kumar" />
+          </div>
         </div>
-        <div class="btn">
-          <button id="btn1"><a href="resumewebdev.pdf">Download CV</a></button>
-          <button id="btn2"><a href="#contact">Hire me</a></button>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-inner wrapper">
+          <div class="about-img reveal">
+            <img src="imagevansh.png" alt="Vansh Kumar" />
+          </div>
+          <div class="about-text reveal">
+            <h2>About <span>Me</span></h2>
+            <h3>Full Stack Developer</h3>
+            <p>
+              I'm Vansh, a Full Stack Developer based in Modinagar, Uttar
+              Pradesh. I am pursuing a B.Tech in Information Technology at
+              R. D. Engineering College (AKTU, Lucknow) and building production-style
+              web apps with MongoDB, Express.js, React.js, and Node.js.
+            </p>
+            <p>
+              I care about practical architecture: REST APIs, authentication,
+              database design, and interfaces that stay clear on every screen
+              size. I am looking for opportunities to contribute, learn quickly,
+              and ship work that is useful in a collaborative engineering team.
+            </p>
+            <ul class="about-meta">
+              <li><strong>Location</strong> Modinagar, Uttar Pradesh</li>
+              <li><strong>Focus</strong> MERN, APIs, responsive UI</li>
+              <li><strong>Status</strong> Open to internships &amp; freelance</li>
+            </ul>
+            <div class="btn">
+              <a class="btn-primary" href="#project">View projects</a>
+            </div>
+          </div>
         </div>
-        <div class="home-img">
-          <img src="imagevansh.png" alt="" />
-          <!-- <img src="https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA4L2pvYjEwMzktZWxlbWVudC0yNi0zOTNfMS5qcGc.jpg" alt=""> -->
-        </div>
-      </div>
-    </section>
-    <section class="about" id="about">
-      <div class="about-img">
-        <img src="imagevansh.png" alt="" />
-      </div>
-      <div class="about-text">
-        <h2>About <span>Me</span></h2>
-        <h4>Frontend Developer!</h4>
-        <p>
-         ello! I'm Vansh, a driven Full Stack Developer with a strong foundation in computer science and a knack for crafting efficient, user-centric applications. My journey into tech is fueled by a desire to learn, innovate, and contribute to projects that make a difference. I thrive in collaborative environments and am always excited to tackle new challenges.
-        </p>
-        <div class="btn">
-          <button id="btn1"><a href="">More About me</a></button>
-        </div>
-      </div>
-      <!-- <div id="string">
-        <svg width="100%" height="200" xmlns="http://www.w3.org/2000/svg">
-          <path
-            d="M 10 100 Q 250 100 1500 100"
-            stroke="white"
-            fill="transparent"
-          />
-        </svg>
-      </div> -->
-    </section>
-    <section class="services " id="services" >
-      <div class="services">
-        <div class="main">
-          <h1 class="sub-title">My <span>Education</span></h1>
+      </section>
+
+      <section class="education" id="education">
+        <div class="wrapper">
+          <h2 class="sub-title reveal">My <span>Education</span></h2>
           <div class="Education-list">
-            <div>
-              <h3 class="timeline-data">
-                <i class="fa fa-calendar" style="color: #00eeff"></i>(2022-2023)
-              </h3>
-              <h2>Intermediate</h2>
-              <p>
-                I have Completed my Intermediate from UP BOARD and I got a 87%
-                marks in intermediate Lorem ipsum dolor sit amet consectetur
-                adipisicing elit. Vel delectus quis dolor explicabo minus
+            <article class="edu-card reveal">
+              <p class="timeline-data">
+                <i class="fa fa-calendar" aria-hidden="true"></i>
+                2023 – 2027
               </p>
-              <a href="" class="read">learn More</a>
-            </div>
-            <div>
-              <h3 class="timeline-data">
-                <i class="fa fa-calendar" style="color: #00eeff"></i>
-                (2023-2024)
-              </h3>
-              <h2>Bachelor of Technology | (First Year)</h2>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut,
-                nulla facilis incidunt totam, hic vitae reiciendis, voluptatum
-                commodi deserunt fugiat accusantium eos!
+              <h3>B.Tech in Information Technology</h3>
+              <p class="edu-place">
+                R. D. Engineering College, AKTU — Lucknow
               </p>
-              <a href="" class="read">learn More</a>
-            </div>
-            <div>
-              <h3 class="timeline-data">
-                <i class="fa fa-calendar" style="color: #00eeff"></i>
-                (2024-2025)
-              </h3>
-              <h2>Bachelor of Technology | (Second Year)</h2>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut,
-                nulla facilis incidunt totam, hic vitae reiciendis, voluptatum
-                commodo Lorem ipsum dolor sit, amet consectetur adipisicing
-                elit. Dolores, cupiditate.
+                Undergraduate program covering data structures, algorithms,
+                object-oriented programming, and full stack web development.
+                Currently applying coursework through MERN projects, REST APIs,
+                and Git-based collaboration.
               </p>
-              <a href="" class="read">learn More</a>
-            </div>
+            </article>
+            <article class="edu-card reveal">
+              <p class="timeline-data">
+                <i class="fa fa-calendar" aria-hidden="true"></i>
+                2023
+              </p>
+              <h3>Senior Secondary (XII), Science</h3>
+              <p class="edu-place">
+                Dr. K. N. Modi Science and Commerce College, UP Board
+              </p>
+              <p>
+                Completed Class XII in Science with 87% from the Uttar Pradesh
+                Board, building a strong foundation in mathematics and logical
+                problem solving that now supports programming and DSA practice.
+              </p>
+            </article>
+            <article class="edu-card reveal">
+              <p class="timeline-data">
+                <i class="fa fa-calendar" aria-hidden="true"></i>
+                2021
+              </p>
+              <h3>Secondary (X)</h3>
+              <p class="edu-place">
+                Dr. K. N. Modi Science and Commerce College, UP Board
+              </p>
+              <p>
+                Completed Class X from the Uttar Pradesh Board, developing
+                discipline, communication, and the study habits that still guide
+                how I learn new technologies.
+              </p>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
-    <h1 class="sub-title">My <span>Skills</span></h1>
-    <section id="skills">
-      <div class="skills padd-15">
-        <h1 class="heading1">Technical Skill</h1>
-        <div class="row">
-          <div class="skill-item padd-15">
-            <h5>
-              <i style="color: #c95d2e" class="fa-brands fa-html5"></i> HTML
-            </h5>
-            <div class="progress">
-              <div class="progress-in" style="width: 90%"></div>
-              <div class="skill-precent">90%</div>
-            </div>
-          </div>
-          <div class="skill-item padd-15">
-            <h5>
-              <i style="color: #147bbc" class="fa-brands fa-css3-alt"></i> CSS
-            </h5>
-            <div class="progress">
-              <div class="progress-in" style="width: 80%"></div>
-              <div class="skill-precent">80%</div>
-            </div>
-          </div>
-          <div class="skill-item padd-15">
-            <h5>
-              <i style="color: #b0bc1e" class="fa-brands fa-js"></i> JavaScript
-            </h5>
-            <div class="progress">
-              <div class="progress-in" style="width: 75%"></div>
-              <div class="skill-precent">75%</div>
-            </div>
-          </div>
-          <div class="skill-item padd-15">
-            <h5>
-              <i style="color: green;" class="fa-brands fa-node-js"></i> Node.js and Express.js
-            </h5>
-            <div class="progress">
-              <div class="progress-in" style="width: 70%"></div>
-              <div class="skill-precent">70%</div>
-            </div>
-          </div>
-          <div class="skill-item padd-15">
-            <h5>
-              <i style="color: #00eeff;" class="fa-solid fa-database"></i> My Sql and MongoDB
-            </h5>
-            <div class="progress">
-              <div class="progress-in" style="width: 65%"></div>
-              <div class="skill-precent">65%</div>
-            </div>
-            
-          </div>
-        </div>
-      </div>
+      </section>
 
-      <!-- <div class="container1" id="skill">
-        <h1 class="heading1">Technical Skill</h1>
-        <div class="Technical-bars">
-          <div class="bars"><i style="color: #c95d2e;" class="fa-brands fa-html5"></i>
-            <div class="info">
-              <span>HTML</span>
+      <section class="skills-section" id="skills">
+        <div class="wrapper">
+          <h2 class="sub-title reveal">My <span>Skills</span></h2>
+          <div class="skills-grid">
+            <div class="skills reveal">
+              <h3 class="heading1">Technical skills</h3>
+              <div class="skill-item">
+                <h4>
+                  <i class="fa-brands fa-html5" style="color: #c95d2e"></i>
+                  HTML &amp; CSS
+                </h4>
+                <div class="progress">
+                  <div class="progress-in" data-width="90"></div>
+                  <span class="skill-precent">90%</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <h4>
+                  <i class="fa-brands fa-js" style="color: #b0bc1e"></i>
+                  JavaScript
+                </h4>
+                <div class="progress">
+                  <div class="progress-in" data-width="80"></div>
+                  <span class="skill-precent">80%</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <h4>
+                  <i class="fa-brands fa-node-js" style="color: #3c873a"></i>
+                  Node.js &amp; Express.js
+                </h4>
+                <div class="progress">
+                  <div class="progress-in" data-width="75"></div>
+                  <span class="skill-precent">75%</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <h4>
+                  <i class="fa-brands fa-react" style="color: #61dafb"></i>
+                  React.js
+                </h4>
+                <div class="progress">
+                  <div class="progress-in" data-width="70"></div>
+                  <span class="skill-precent">70%</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <h4>
+                  <i class="fa-solid fa-database" style="color: #00eeff"></i>
+                  MongoDB &amp; MySQL
+                </h4>
+                <div class="progress">
+                  <div class="progress-in" data-width="70"></div>
+                  <span class="skill-precent">70%</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <h4>
+                  <i class="fa-brands fa-java" style="color: #e76f00"></i>
+                  Java, OOP &amp; DSA
+                </h4>
+                <div class="progress">
+                  <div class="progress-in" data-width="65"></div>
+                  <span class="skill-precent">65%</span>
+                </div>
+              </div>
             </div>
-            <div class="progress-line html">
-                  <span>hello</span>
-            </div>
-          </div>
-          <div class="bars"><i style="color: #147bbc;" class="fa-brands fa-css3-alt"></i>
-            <i style="color: #147bbc;"class="fa-brands fa-css"></i>
-            <div class="info">
-              <span>CSS</span>
-            </div>
-            <div class="progress-line css">
-                  <span></span>
-            </div>
-          </div>
-          <div class="bars"><i style="color: #b0bc1e;" class="fa-brands fa-js"></i>
-            <div class="info">
-              <span>JavaScript</span>
-            </div>
-            <div class="progress-line js">
-                  <span></span>
-            </div>
-          </div>
-          <div class="bars"><i style="color: #c32ec9" class="fa-brands fa-python"></i>
-            <div class="info">
-              <span>Python</span>
-            </div>
-            <div class="progress-line Python">
-                  <span></span>
-            </div>
-          </div>
-          <div class="bars"><i style="color: #69bcbc;" class="fa-brands fa-react"></i>
-            <div class="info">
-              <span>React.js</span>
-            </div>
-            <div class="progress-line react">
-                  <span></span>
-            </div>
-          </div>
-        </div>
-      </div> -->
 
-      <div class="container1">
-        <h1 class="heading1">Professional skills</h1>
-        <div class="radial-bars">
-          <div class="radial-bar">
-            <svg x="0px" y="0px" viewBox="0 0 200 200">
-              <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-              <circle class="path path-1" cx="100" cy="100" r="80"></circle>
-            </svg>
-            <div class="precentage">90%</div>
-            <div class="text">Creativity</div>
+            <div class="container1 reveal">
+              <h3 class="heading1">Professional skills</h3>
+              <div class="radial-bars">
+                <div class="radial-bar">
+                  <svg viewBox="0 0 200 200" aria-hidden="true">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+                  </svg>
+                  <div class="precentage">90%</div>
+                  <div class="text">Creativity</div>
+                </div>
+                <div class="radial-bar">
+                  <svg viewBox="0 0 200 200" aria-hidden="true">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-2" cx="100" cy="100" r="80"></circle>
+                  </svg>
+                  <div class="precentage">70%</div>
+                  <div class="text">Communication</div>
+                </div>
+                <div class="radial-bar">
+                  <svg viewBox="0 0 200 200" aria-hidden="true">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-3" cx="100" cy="100" r="80"></circle>
+                  </svg>
+                  <div class="precentage">80%</div>
+                  <div class="text">Problem solving</div>
+                </div>
+                <div class="radial-bar">
+                  <svg viewBox="0 0 200 200" aria-hidden="true">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-4" cx="100" cy="100" r="80"></circle>
+                  </svg>
+                  <div class="precentage">90%</div>
+                  <div class="text">Teamwork</div>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="radial-bar">
-            <svg x="0px" y="0px" viewBox="0 0 200 200">
-              <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-              <circle class="path path-2" cx="100" cy="100" r="80"></circle>
-            </svg>
-            <div class="precentage">65%</div>
-            <div class="text">Communication</div>
-          </div>
-          <div class="radial-bar">
-            <svg x="0px" y="0px" viewBox="0 0 200 200">
-              <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-              <circle class="path path-3" cx="100" cy="100" r="80"></circle>
-            </svg>
-            <div class="precentage">70%</div>
-            <div class="text">Problem Solving</div>
-          </div>
-          <div class="radial-bar">
-            <svg x="0px" y="0px" viewBox="0 0 200 200">
-              <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-              <circle class="path path-4" cx="100" cy="100" r="80"></circle>
-            </svg>
-            <div class="precentage">90%</div>
-            <div class="text">TeamWork</div>
+
+          <div class="cert-row reveal">
+            <h3 class="heading1">Certifications</h3>
+            <div class="cert-list">
+              <a
+                href="https://www.hackerrank.com/certificates/d9f159db439d"
+                target="_blank"
+                rel="noopener noreferrer"
+                >HackerRank Certificate</a
+              >
+              <a
+                href="https://www.guvi.in/share-certificate/F7tOQ08738032AzEc1"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GUVI Certificate</a
+              >
+              <a
+                href="https://www.theforage.com/completion-certificates/T6kdcdKSTfg2aotxT/hzmoNKtzvAzXsEqx8_T6kdcdKSTfg2aotxT_7Rj6fQwTah5PzRRQD_1751268194839_completion_certificate.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Forage Job Simulation</a
+              >
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-    <section>
-      <div id="portfolio" id="project">
-        <div class="main-text" id="project">
-          <h2>Latest <span>Project</span></h2>
-          <div class="portfolio-content">
-            <div class="row1">
-              <img
-                src="https://i.ytimg.com/vi/kK9u0DbRxG4/maxresdefault.jpg"
-                alt=""
+      </section>
+
+      <section class="portfolio" id="project">
+        <div class="wrapper">
+          <div class="main-text">
+            <h2 class="sub-title reveal">Latest <span>Projects</span></h2>
+            <div class="portfolio-content">
+              <article class="row1 reveal">
+                <img
+                  src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80"
+                  alt="Accommodation booking interface"
+                />
+                <div class="layer">
+                  <h3>Airbnb Clone</h3>
+                  <p>
+                    Full-stack booking platform with listings, authentication,
+                    CRUD, image uploads, reviews, search, and role-based host
+                    and guest flows.
+                  </p>
+                  <a
+                    href="https://github.com/student-vansh/Airbnb_Project"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Open Airbnb project on GitHub"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </article>
+
+              <article class="row1 reveal">
+                <img
+                  src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=1200&q=80"
+                  alt="Chess board"
+                />
+                <div class="layer">
+                  <h3>Multiplayer Chess</h3>
+                  <p>
+                    Real-time chess application with multiplayer gameplay,
+                    designed as a full-stack JavaScript project for live
+                    sessions between players.
+                  </p>
+                  <a
+                    href="https://github.com/student-vansh/Chess-Project"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Open Chess project on GitHub"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </article>
+
+              <article class="row1 reveal">
+                <img
+                  src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1200&q=80"
+                  alt="Agriculture field"
+                />
+                <div class="layer">
+                  <h3>Harvest Hacker</h3>
+                  <p>
+                    Developed a basic agriculture-focused web application as part of the Smart India Hackathon (SIH) project. The website aims to help farmers access useful agricultural information and smart solutions through a simple, user-friendly, and multilingual interface.
+                  </p>
+                  <a
+                    href="https://student-vansh.github.io/Project_SIH/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Open Harvest Hacker agriculture website"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-inner wrapper">
+          <div class="contact-text reveal">
+            <h2>Contact <span>Me</span></h2>
+            <h3>Let's work together</h3>
+            <p>
+              I am available for internships, freelance work, and full stack
+              collaborations. Share a brief about your product or team and I
+              will get back with next steps.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:vansh200622@gmail.com">
+                  <i class="fa-solid fa-paper-plane"></i>
+                  vansh200622@gmail.com
+                </a>
+              </li>
+              <li>
+                <a href="tel:+917520144630">
+                  <i class="fa-solid fa-phone"></i>
+                  +91 75201 44630
+                </a>
+              </li>
+              <li>
+                <span>
+                  <i class="fa-solid fa-location-dot"></i>
+                  Modinagar, Uttar Pradesh, India
+                </span>
+              </li>
+            </ul>
+            <div class="contact-icons">
+              <a
+                href="https://github.com/student-vansh"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/vansh-9196422b4/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+              <a
+                href="https://www.hackerrank.com/profile/vansh200622"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="HackerRank"
+                ><i class="fa-brands fa-hackerrank"></i
+              ></a>
+              <a
+                href="https://youtube.com/@codingvansh?si=1wUIQHJnBT_YOBcw"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="contact-form reveal">
+            <form id="contact-form" action="#" method="post">
+              <label class="sr-only" for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+              <label class="sr-only" for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="Your email"
+                required
               />
-              <div class="layer">
-                <h5>Amazon Clone Design</h5>
-                <p>
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Nesciunt esse nulla eius voluptas ducimus quaerat cumque
-                  accusamus dignissimos assumenda id aliquid eos temporibus
-                  asperiores iure recusandae blanditiis, numquam facilis
-                  voluptatem quod maxime velit!
-                </p>
-                <a href="#"
-                  ><i
-                    class="fa-solid fa-arrow-up-right-from-square"
-                    style="color: aliceblue"
-                  ></i
-                ></a>
-              </div>
-            </div>
-            <div class="row1">
-              <img
-                src="https://i.ytimg.com/vi/G0jO8kUrg-I/maxresdefault.jpg"
-                alt=""
-              />
-              <div class="layer">
-                <h5>To Do App</h5>
-                <p>
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Nesciunt esse nulla eius voluptas ducimus quaerat cumque
-                  accusamus dignissimos assumenda id aliquid eos temporibus
-                  asperiores iure recusandae blanditiis, numquam facilis
-                  voluptatem quod maxime velit!
-                </p>
-                <a href="#"
-                  ><i
-                    class="fa-solid fa-arrow-up-right-from-square"
-                    style="color: aliceblue"
-                  ></i
-                ></a>
-              </div>
-            </div>
-            <div class="row1">
-              <!-- <img
-                src="https://user-images.githubusercontent.com/82983177/198979111-31d9b542-b5d0-48b2-849c-87c771f67bf8.png"
-                alt=""
-              /> -->
-              <img src="https://images.crazygames.com/chess-online-multiplayer-game/20221128113100/chess-online-multiplayer-game-cover?auto=format%2Ccompress&q=45&cs=strip&ch=DPR&w=1200&h=630&fit=crop" alt="">
-              <div class="layer">
-                <h5>Chess Game App</h5>
-                <p>
-                  This the full Stack Project For the MultiPlayer Chess Game
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum voluptatibus sequi deserunt iste dolor eligendi impedit modi illo exercitationem .
-                </p>
-                <a href="#"
-                  ><i
-                    class="fa-solid fa-arrow-up-right-from-square"
-                    style="color: aliceblue"
-                  ></i
-                ></a>
-              </div>
-            </div>
+              <label class="sr-only" for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="Subject" />
+              <label class="sr-only" for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                cols="40"
+                rows="8"
+                placeholder="Your message"
+                required
+              ></textarea>
+              <input type="submit" value="Send message" class="send" />
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
           </div>
         </div>
-      </div>
-    </section>
-    <section class="contact" id="contact">
-      <div class="contact-text">
-        <h2>Contact <span>Me</span></h2>
-        <h4>Let's work Together</h4>
-        <p>
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Unde, itaque
-          libero reiciendis quisquam maxime nisi dolorum placeat repellat
-          quibusdam, dolor reprehenderit sit, dolorem laudantium ratione est
-          necessitatibus amet assumenda. Vero beatae voluptatem sequi.
-        </p>
-        <div class="contact-list">
-          <li><i class="fa-solid fa-paper-plane"></i>contact@gmail.com</li>
-          <li><i class="fa-solid fa-phone"></i>0123456789</li>
-
-        </div>
-        <div class="contact-icons">
-          <a href=""><i class="fa-brands fa-facebook"></i></a>
-          <a href=""><i class="fa-brands fa-instagram"></i></a>
-          <a href=""><i class="fa-brands fa-square-x-twitter"></i></a>
-          <a href=""><i class="fa-brands fa-linkedin"></i></a>
-        </div>
-      </div>
-       <div class="contact-form">
-        <form action="">
-          <input type="text" placeholder="Enter Your Name" required>
-          <input type="email" placeholder="Enter Your Email" required>
-          <input type="" placeholder="Enter Your Subject">
-          <textarea name="" id="" cols="40" rows="10" placeholder="Enter Your Messege" required></textarea>
-          <input type="submit" value="submit" class="send">
-        </form>
-       </div>
-    </section>
+      </section>
     </main>
-    <div class="last-text">
-      <p>Developed with love by VANSH KUMAR @ 2025</p>
-    </div>
-    <a href="" class="top"><i class="fa-solid fa-arrow-up"></i></a>
- 
+
+    <footer class="last-text">
+      <p>Designed and developed by Vansh Kumar © 2026</p>
+    </footer>
+    <a href="#home" class="top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
     <script
       src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
       integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
@@ -421,5 +535,3 @@
     <script src="index.js"></script>
   </body>
 </html>
-
-
